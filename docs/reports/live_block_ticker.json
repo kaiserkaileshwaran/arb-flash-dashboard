@@ -4,8 +4,8 @@
   "rpc_endpoint": "https://arbitrum-one.public.blastapi.io",
   "asm_eval_ns": 105.1,
   "asm_eval_us": 0.105,
-  "rpc_rtt_ms": 91.32,
-  "block_number": 528564789,
+  "rpc_rtt_ms": 89.99,
+  "block_number": 528564793,
   "gas_price_gwei": 0.0200,
   "latest_nonce": 30,
   "latest_nonce_hex": "0x1e",
@@ -22,5 +22,5 @@
   "total_onchain_inr": "83.60",
   "metamask_eth_balance": "0.00000472",
   "relayer_eth_balance": "0.00002001",
-  "updated_epoch": 1795958524
+  "updated_epoch": 1795958525
 }
