@@ -19,10 +19,10 @@
       "active": true,
       "entrypoint": "executeStealthXorArbitrage(bytes32[10],uint256,uint256)",
       "closest_target_masked_preview": "0x6972e8...dd49b6 [XOR-CLOAKED]",
-      "xor_encrypted_calldata_prefix": "0x8f4e2b91d5df952a8f53fe42ea451458f9a262ab...",
+      "xor_encrypted_calldata_prefix": "0x8f4e2b91242358931a50eaf1be539a64bf632912...",
       "xor_encrypted_total_bytes": 388,
       "plaintext_addresses_exposed_in_xor_payload": 0,
-      "polymorphic_tail_envelope_digest": "0xd98cfcb52d5d0f71...",
+      "polymorphic_tail_envelope_digest": "0xcc7ff050e32bf2f1...",
       "deployed_abi_tail_cloaking_compatible": true
     },
     "shield_2_silent_vault_delayed_sweep": {
@@ -91,8 +91,8 @@
     "wss_sequencer_feed": {
       "connected": true,
       "endpoint": "wss://arb1-feed.arbitrum.io/feed",
-      "frames_received": 24,
-      "oracle_updates_detected": 2,
+      "frames_received": 7,
+      "oracle_updates_detected": 1,
       "whale_swaps_decoded": 0,
       "co_location_region": "AWS us-east-1 (N. Virginia \u2014 Co-Located with Arbitrum Sequencer)"
     },
@@ -117,7 +117,7 @@
     "bidirectional_reverse_mirrors_active": true,
     "liquidation_swap_fee_tier_1bp_active": true,
     "stealth_5_shields_active": true,
-    "ts": 1796140787.6948564
+    "ts": 1796140789.7615469
   },
   "table2_under_2pct_fast_triggers": [
     {
@@ -131,9 +131,9 @@
         "daily_hf_drift": 0.000148,
         "hf_next_250ms_block": 1.01008736,
         "hf_next_60s": 1.01008726,
-        "eta_seconds": 5891604,
+        "eta_seconds": 5891603,
         "eta_hours": 1636.56,
-        "predicted_liq_unix_ts": 1802032390,
+        "predicted_liq_unix_ts": 1802032391,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -151,7 +151,7 @@
         "daily_hf_drift": 4.9e-05,
         "hf_next_250ms_block": 1.01040694,
         "hf_next_60s": 1.01040691,
-        "eta_seconds": 18234716,
+        "eta_seconds": 18234714,
         "eta_hours": 5065.2,
         "predicted_liq_unix_ts": 1814375502,
         "quiet_block_sniper_armed": false
@@ -170,10 +170,10 @@
         "net_decay_apy_pct": 5.4,
         "daily_hf_drift": 0.000148,
         "hf_next_250ms_block": 1.01091519,
-        "hf_next_60s": 1.01091509,
+        "hf_next_60s": 1.01091508,
         "eta_seconds": 6375053,
         "eta_hours": 1770.85,
-        "predicted_liq_unix_ts": 1802515839,
+        "predicted_liq_unix_ts": 1802515841,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -191,9 +191,9 @@
         "daily_hf_drift": 0.000148,
         "hf_next_250ms_block": 1.0116684,
         "hf_next_60s": 1.0116683,
-        "eta_seconds": 6814930,
+        "eta_seconds": 6814929,
         "eta_hours": 1893.04,
-        "predicted_liq_unix_ts": 1802955716,
+        "predicted_liq_unix_ts": 1802955717,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_B_MID_CAP_BORROWER",
@@ -213,7 +213,7 @@
         "hf_next_60s": 1.01351175,
         "eta_seconds": 13316870,
         "eta_hours": 3699.13,
-        "predicted_liq_unix_ts": 1809457656,
+        "predicted_liq_unix_ts": 1809457658,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -230,10 +230,10 @@
         "net_decay_apy_pct": 5.4,
         "daily_hf_drift": 0.000148,
         "hf_next_250ms_block": 1.01980927,
-        "hf_next_60s": 1.01980917,
+        "hf_next_60s": 1.01980916,
         "eta_seconds": 11569196,
         "eta_hours": 3213.67,
-        "predicted_liq_unix_ts": 1807709982,
+        "predicted_liq_unix_ts": 1807709984,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -253,7 +253,7 @@
         "hf_next_60s": 1.02179728,
         "eta_seconds": 38190640,
         "eta_hours": 10608.51,
-        "predicted_liq_unix_ts": 1834331426,
+        "predicted_liq_unix_ts": 1834331428,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_LONG_TAIL_SWEET_SPOT",
@@ -269,9 +269,9 @@
       "interest_creep_eta": {
         "net_decay_apy_pct": 1.8,
         "daily_hf_drift": 4.9e-05,
-        "hf_next_250ms_block": 1.02558639,
+        "hf_next_250ms_block": 1.02558638,
         "hf_next_60s": 1.02558635,
-        "eta_seconds": 44829099,
+        "eta_seconds": 44829097,
         "eta_hours": 12452.53,
         "predicted_liq_unix_ts": 1840969885,
         "quiet_block_sniper_armed": false
@@ -283,15 +283,15 @@
     {
       "type": "AAVE_PRE_LIQ_ROUND_1_0_PREWARMED",
       "target": "0x4e78640b18fc9a4989e66a457ed1ef547d17d15e",
-      "hf": 1.036043,
+      "hf": 1.036042,
       "rounded_hf_1dec": 1.0,
-      "distance_pct": 3.6043,
+      "distance_pct": 3.6042,
       "interest_creep_eta": {
         "net_decay_apy_pct": 1.8,
         "daily_hf_drift": 4.9e-05,
         "hf_next_250ms_block": 1.0360425,
-        "hf_next_60s": 1.03604247,
-        "eta_seconds": 63148212,
+        "hf_next_60s": 1.03604246,
+        "eta_seconds": 63148210,
         "eta_hours": 17541.17,
         "predicted_liq_unix_ts": 1859288998,
         "quiet_block_sniper_armed": false
@@ -311,9 +311,9 @@
         "daily_hf_drift": 8.8e-05,
         "hf_next_250ms_block": 1.03730619,
         "hf_next_60s": 1.03730613,
-        "eta_seconds": 36766240,
+        "eta_seconds": 36766239,
         "eta_hours": 10212.84,
-        "predicted_liq_unix_ts": 1832907026,
+        "predicted_liq_unix_ts": 1832907027,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -333,7 +333,7 @@
         "hf_next_60s": 1.03904575,
         "eta_seconds": 38480631,
         "eta_hours": 10689.06,
-        "predicted_liq_unix_ts": 1834621417,
+        "predicted_liq_unix_ts": 1834621419,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -353,7 +353,7 @@
         "hf_next_60s": 1.04064835,
         "eta_seconds": 23739282,
         "eta_hours": 6594.24,
-        "predicted_liq_unix_ts": 1819880068,
+        "predicted_liq_unix_ts": 1819880070,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -771,21 +771,21 @@
   "aave_v3_borrowers_monitored": 211,
   "multi_route_bundle_probes": 0,
   "total_rpc_checks_per_cycle": 150,
-  "cycles_scanned": 5,
-  "scan_duration_sec": 0.252,
-  "rpc_latency_min_ms": 252.11,
-  "rpc_latency_avg_ms": 415.64,
+  "cycles_scanned": 1,
+  "scan_duration_sec": 0.354,
+  "rpc_latency_min_ms": 353.31,
+  "rpc_latency_avg_ms": 353.31,
   "chainlink_eth_usd_price": 1698.91,
-  "univ3_1bp_eth_spot_usd": 1699.64,
-  "oracle_deviation_bps": 4.3,
+  "univ3_1bp_eth_spot_usd": 1698.45,
+  "oracle_deviation_bps": 2.71,
   "pre_oracle_radar_alerts": [
     {
       "borrower": "0x6972e80ce9af210fc14c61871cdb5303fadd49b6",
       "direction": "LONG_CRYPTO_SHORT_STABLE",
       "trigger_eth_usd": 1677.44,
-      "univ3_spot_eth_usd": 1699.64,
+      "univ3_spot_eth_usd": 1698.45,
       "chainlink_eth_usd": 1698.91,
-      "spot_distance_bps": 132.3,
+      "spot_distance_bps": 125.3,
       "pre_oracle_crossed": false,
       "status": "WITHIN_150BPS_PRE_ORACLE_ALERT_WINDOW"
     },
@@ -793,9 +793,19 @@
       "borrower": "0x3f60008dfd0efc03f476d9b489d6c5b13b3ebf2c",
       "direction": "CROSS_CRYPTO",
       "trigger_eth_usd": 1676.5,
-      "univ3_spot_eth_usd": 1699.64,
+      "univ3_spot_eth_usd": 1698.45,
       "chainlink_eth_usd": 1698.91,
-      "spot_distance_bps": 138.0,
+      "spot_distance_bps": 130.9,
+      "pre_oracle_crossed": false,
+      "status": "WITHIN_150BPS_PRE_ORACLE_ALERT_WINDOW"
+    },
+    {
+      "borrower": "0xcb6586874cc04b01cc4fdb777de502cea7b3d6c1",
+      "direction": "CROSS_CRYPTO",
+      "trigger_eth_usd": 1674.41,
+      "univ3_spot_eth_usd": 1698.45,
+      "chainlink_eth_usd": 1698.91,
+      "spot_distance_bps": 143.6,
       "pre_oracle_crossed": false,
       "status": "WITHIN_150BPS_PRE_ORACLE_ALERT_WINDOW"
     }
@@ -814,13 +824,13 @@
   "aws_failover_state": {
     "role": "ACTIVE_FAILOVER_BROADCASTER",
     "aws_online": false,
-    "aws_heartbeat_age_sec": 3053983.1,
+    "aws_heartbeat_age_sec": 3053985.2,
     "broadcast_enabled": true,
     "rtt_half_precompensation": {
-      "target_block_timestamp_uint40": 1796140788,
+      "target_block_timestamp_uint40": 1796140790,
       "measured_min_rtt_ms": 45.0,
       "one_way_flight_lead_ms": 22.5,
-      "precompensated_fire_epoch": 1796140787.9775,
+      "precompensated_fire_epoch": 1796140789.9775,
       "staggered_4nonce_offsets_ms": [
         -15.0,
         0.0,
@@ -843,7 +853,7 @@
     "0x92307986aeba9a3bc6f3aaae27786025f7d4718f": 1.019809,
     "0x8b81420441ac3933c58d1190c8499c2f89eb1263": 1.021797,
     "0x3ee505ba316879d246a8fd2b3d7ee63b51b44fab": 1.025586,
-    "0x4e78640b18fc9a4989e66a457ed1ef547d17d15e": 1.036043,
+    "0x4e78640b18fc9a4989e66a457ed1ef547d17d15e": 1.036042,
     "0xa2102320fdc124bbd41e93ff0779b89b0aef8496": 1.037306,
     "0x0e80e7f0540e63efc7dd3fadf9a95a62d0eb50b6": 1.039046,
     "0xd9a6d4586e58e934245c7fba293b1330e2374879": 1.039273,
@@ -995,8 +1005,8 @@
   "bundled_route_labels": [],
   "bundled_multi_route_gross_wei": 0,
   "bundled_multi_route_gross_inr": 0.0,
-  "l2_gas_cost_inr": 0.6645,
-  "bundled_total_gas_cost_inr": 0.6645,
+  "l2_gas_cost_inr": 0.6672,
+  "bundled_total_gas_cost_inr": 0.6672,
   "single_net_if_forced_inr": 0.0,
   "bundled_net_if_forced_inr": 0.0,
   "real_net_profit_executed_inr": 0.0,
@@ -1020,11 +1030,11 @@
   "liquidation_swap_fee_tier_1bp_active": true,
   "asm_kernel_complexity": {
     "asm_loaded": true,
-    "latency_ns": 14573,
-    "per_route_ns": 910.81,
+    "latency_ns": 20204,
+    "per_route_ns": 1262.75,
     "complexity": "O(1) Time | O(1) Auxiliary Space | O(1) Closed-Form Lagrangian Math",
     "top_sweet_spot_usd": 44270.5
   },
-  "ts": 1796140787.7002685,
-  "hmac_sha256_integrity": "7924c6d7378e877832af6206394da4fd4181323f4767109f4a5aa75193446cbf"
+  "ts": 1796140789.7670765,
+  "hmac_sha256_integrity": "8bc810e32fdc170bdf1edd9eae95a07b091619d570797e272f99eeddee801577"
 }
