@@ -10,7 +10,7 @@
   "wss_sequencer_feed": {
     "connected": true,
     "endpoint": "wss://arb1-feed.arbitrum.io/feed",
-    "frames_received": 55,
+    "frames_received": 53,
     "oracle_updates_detected": 0,
     "whale_swaps_decoded": 0,
     "co_location_region": "AWS us-east-1 (N. Virginia \u2014 Co-Located with Arbitrum Sequencer)"
@@ -36,6 +36,6 @@
   "bidirectional_reverse_mirrors_active": true,
   "liquidation_swap_fee_tier_1bp_active": true,
   "stealth_5_shields_active": true,
-  "ts": 1796308426.102025,
-  "hmac_sha256_integrity": "b7ae7eff9116b4206c2f8d7cf8efa52a4cc3aadd8c77b5af52d4fa4ee8c18228"
+  "ts": 1796308565.31242,
+  "hmac_sha256_integrity": "a246cb4d88fd8990e939c1f4e03c26b6db1595715781a5d8013cabcfd230eeec"
 }
