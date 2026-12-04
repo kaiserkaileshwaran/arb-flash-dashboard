@@ -1,8 +1,8 @@
 {
-  "ts": 1796389371.912337,
-  "head_block": 530110921,
-  "lowest_scanned_block": 509876291,
-  "blocks_span_covered": 20234630,
+  "ts": 1796391262.7941866,
+  "head_block": 530118044,
+  "lowest_scanned_block": 509420291,
+  "blocks_span_covered": 20697753,
   "total_cached_users": 5655,
   "all_users": [
     "0x0003410673a82a05cbfb0f5654b19a84b99cb6e9",
