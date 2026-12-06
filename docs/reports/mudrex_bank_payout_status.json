@@ -36,6 +36,6 @@
   "bidirectional_reverse_mirrors_active": true,
   "liquidation_swap_fee_tier_1bp_active": true,
   "stealth_5_shields_active": true,
-  "ts": 1796556627.6287482,
-  "hmac_sha256_integrity": "771641271729e105f70bd0bef4b86a4cdc6fec2e05b43f9573f2d8d1eccd057a"
+  "ts": 1796556825.9266522,
+  "hmac_sha256_integrity": "2cce0b9f71dd4c46887c156ff1363f19d5e259e292ae12e3b204f3110756e339"
 }
