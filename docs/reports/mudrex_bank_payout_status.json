@@ -12,9 +12,8 @@
     "endpoint": "wss://arb1-feed.arbitrum.io/feed",
     "frames_received": 20,
     "oracle_updates_detected": 0,
-    "whale_swaps_decoded": 1,
-    "co_location_region": "AWS us-east-1 (N. Virginia \u2014 Co-Located with Arbitrum Sequencer)",
-    "last_hot_pair_hint": "WETH_GNS"
+    "whale_swaps_decoded": 0,
+    "co_location_region": "AWS us-east-1 (N. Virginia \u2014 Co-Located with Arbitrum Sequencer)"
   },
   "low_competition_lending_markets": {
     "compound_v3_usdc_comet": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
@@ -37,6 +36,6 @@
   "bidirectional_reverse_mirrors_active": true,
   "liquidation_swap_fee_tier_1bp_active": true,
   "stealth_5_shields_active": true,
-  "ts": 1796739755.9372373,
-  "hmac_sha256_integrity": "0bf0577c1c949706129206fd06b80b37309b3db12c70bc36eee51721576e91ea"
+  "ts": 1796739916.490902,
+  "hmac_sha256_integrity": "95a1284887b60fc178202432acba0aaffd189cbe464748e859673d06fdcfd151"
 }
