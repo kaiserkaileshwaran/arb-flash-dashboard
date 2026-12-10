@@ -10,11 +10,11 @@
   "wss_sequencer_feed": {
     "connected": true,
     "endpoint": "wss://arb1-feed.arbitrum.io/feed",
-    "frames_received": 37,
+    "frames_received": 38,
     "oracle_updates_detected": 0,
     "whale_swaps_decoded": 1,
     "co_location_region": "AWS us-east-1 (N. Virginia \u2014 Co-Located with Arbitrum Sequencer)",
-    "last_hot_pair_hint": "WBTC_USDT"
+    "last_hot_pair_hint": "WETH_USDC"
   },
   "low_competition_lending_markets": {
     "compound_v3_usdc_comet": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
@@ -27,8 +27,8 @@
     "active_borrowers_monitored": 34,
     "comet_borrowers_monitored": 34,
     "radiant_v2_borrowers_monitored": 0,
-    "total_monitored_debt_usd": 575291.98,
-    "total_monitored_debt_inr": 54606714.74,
+    "total_monitored_debt_usd": 575292.74,
+    "total_monitored_debt_inr": 54606786.88,
     "liquidatable_now": 0
   },
   "gas_spike_circuit_breaker_tripped": false,
@@ -37,6 +37,6 @@
   "bidirectional_reverse_mirrors_active": true,
   "liquidation_swap_fee_tier_1bp_active": true,
   "stealth_5_shields_active": true,
-  "ts": 1796937700.0253851,
-  "hmac_sha256_integrity": "3c46b4f768e2d952a1d40b42898059c5ea9fc4af4ed3ebd66b9ff6621eda710f"
+  "ts": 1796940274.9757376,
+  "hmac_sha256_integrity": "90abbc251a294a626272d8559ddb926613e529742eb4b3cd17929bf12405d829"
 }
