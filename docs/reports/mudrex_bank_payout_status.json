@@ -12,8 +12,9 @@
     "endpoint": "wss://arb1-feed.arbitrum.io/feed",
     "frames_received": 19,
     "oracle_updates_detected": 1,
-    "whale_swaps_decoded": 0,
-    "co_location_region": "AWS us-east-1 (N. Virginia \u2014 Co-Located with Arbitrum Sequencer)"
+    "whale_swaps_decoded": 1,
+    "co_location_region": "AWS us-east-1 (N. Virginia \u2014 Co-Located with Arbitrum Sequencer)",
+    "last_hot_pair_hint": "WBTC_USDC"
   },
   "low_competition_lending_markets": {
     "compound_v3_usdc_comet": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
@@ -23,11 +24,11 @@
     "radiant_v2_pool": "0xF4B1486DD74D07706052A33d31d7c0AAFD0659E1",
     "silo_finance_repository": "0x8658047e48CC09161f4152c79155Dac1d710Ff0a",
     "dolomite_margin": "0x6Bd780E7fDf01D77e4d475c821f1e7AE05409072",
-    "active_borrowers_monitored": 30,
-    "comet_borrowers_monitored": 30,
+    "active_borrowers_monitored": 31,
+    "comet_borrowers_monitored": 31,
     "radiant_v2_borrowers_monitored": 0,
-    "total_monitored_debt_usd": 404412.36,
-    "total_monitored_debt_inr": 38386821.21,
+    "total_monitored_debt_usd": 406482.43,
+    "total_monitored_debt_inr": 38583312.26,
     "liquidatable_now": 0
   },
   "gas_spike_circuit_breaker_tripped": false,
@@ -36,6 +37,6 @@
   "bidirectional_reverse_mirrors_active": true,
   "liquidation_swap_fee_tier_1bp_active": true,
   "stealth_5_shields_active": true,
-  "ts": 1797650006.2204967,
-  "hmac_sha256_integrity": "8505fb58d6e58cdb44c92745ab2d90c3357624f252eac8fba17ccbaa3887eb6a"
+  "ts": 1797652518.737347,
+  "hmac_sha256_integrity": "924796c5a228215b99a27f56b659b96ebda07c695f20e8e3c9d51637a52db5af"
 }
