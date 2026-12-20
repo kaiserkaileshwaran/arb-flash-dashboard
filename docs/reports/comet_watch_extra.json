@@ -1,7 +1,7 @@
 {
-  "ts": 1797744536.7571957,
-  "pairs_scanned": 2035,
-  "active_borrowers": 28,
+  "ts": 1797746471.9641626,
+  "pairs_scanned": 2034,
+  "active_borrowers": 29,
   "radiant_active_borrowers": 0,
   "targets": [
     {
@@ -9,9 +9,9 @@
       "market": "0xd98Be00b5D27fc98112BdE293e487f8D4cA57d07",
       "borrower": "0x4f6872a24ff019550048668094da427dcd49723a",
       "symbol": "USDT",
-      "debt_usd": 325487.78,
+      "debt_usd": 325488.44,
       "is_liquidatable": false,
-      "est_bonus_usd": 26039.02,
+      "est_bonus_usd": 26039.07,
       "label": "Compound V3 USDT Comet ($325,488 USDT Debt \u2022 8% Zero-Capital Absorb Bonus)"
     },
     {
@@ -19,9 +19,9 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0x677313262fc22aaaccadab9a0f69240ef0969990",
       "symbol": "USDC",
-      "debt_usd": 100063.18,
+      "debt_usd": 100063.36,
       "is_liquidatable": false,
-      "est_bonus_usd": 8005.05,
+      "est_bonus_usd": 8005.07,
       "label": "Compound V3 USDC Comet ($100,063 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
     },
     {
@@ -29,7 +29,7 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0xae7853a2ab2d63e2d9804a4dd848a4c7f035ebff",
       "symbol": "USDC",
-      "debt_usd": 32023.07,
+      "debt_usd": 32023.13,
       "is_liquidatable": false,
       "est_bonus_usd": 2561.85,
       "label": "Compound V3 USDC Comet ($32,023 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -39,7 +39,7 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0xd9574df35542c8b1eca27071ec26f7742e6459f2",
       "symbol": "USDC",
-      "debt_usd": 26732.84,
+      "debt_usd": 26732.89,
       "is_liquidatable": false,
       "est_bonus_usd": 2138.63,
       "label": "Compound V3 USDC Comet ($26,733 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -49,7 +49,7 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0xe3518001eea560594091ff38303a61b6954ff8d0",
       "symbol": "USDC",
-      "debt_usd": 15333.03,
+      "debt_usd": 15333.06,
       "is_liquidatable": false,
       "est_bonus_usd": 1226.64,
       "label": "Compound V3 USDC Comet ($15,333 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -59,7 +59,7 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0x22062d52dfca70f53a4ede9b330dc35e580c4156",
       "symbol": "USDC",
-      "debt_usd": 15000.11,
+      "debt_usd": 15000.13,
       "is_liquidatable": false,
       "est_bonus_usd": 1200.01,
       "label": "Compound V3 USDC Comet ($15,000 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -69,7 +69,7 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0x70fc1ad83afc32d20670fa96d39527e0792512b1",
       "symbol": "USDC",
-      "debt_usd": 14333.99,
+      "debt_usd": 14334.01,
       "is_liquidatable": false,
       "est_bonus_usd": 1146.72,
       "label": "Compound V3 USDC Comet ($14,334 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -79,7 +79,7 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0x18b4aa1d27a0b846f9a36683d19b3d4db686be3c",
       "symbol": "USDC",
-      "debt_usd": 13436.38,
+      "debt_usd": 13436.4,
       "is_liquidatable": false,
       "est_bonus_usd": 1074.91,
       "label": "Compound V3 USDC Comet ($13,436 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -89,9 +89,9 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0x0d5bc29206aef1f32e0613bb2c915d74407a8b67",
       "symbol": "USDC",
-      "debt_usd": 12929.93,
+      "debt_usd": 12929.95,
       "is_liquidatable": false,
-      "est_bonus_usd": 1034.39,
+      "est_bonus_usd": 1034.4,
       "label": "Compound V3 USDC Comet ($12,930 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
     },
     {
@@ -99,9 +99,9 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0x56df226cf336d687acc2c8e2e01ccdba5620d627",
       "symbol": "USDC",
-      "debt_usd": 12708.91,
+      "debt_usd": 12708.94,
       "is_liquidatable": false,
-      "est_bonus_usd": 1016.71,
+      "est_bonus_usd": 1016.72,
       "label": "Compound V3 USDC Comet ($12,709 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
     },
     {
@@ -109,7 +109,7 @@
       "market": "0xd98Be00b5D27fc98112BdE293e487f8D4cA57d07",
       "borrower": "0x0e5bd1e20696ade3c4295676acb5bd0a26e64c08",
       "symbol": "USDT",
-      "debt_usd": 10722.12,
+      "debt_usd": 10722.14,
       "is_liquidatable": false,
       "est_bonus_usd": 857.77,
       "label": "Compound V3 USDT Comet ($10,722 USDT Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -119,9 +119,9 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0xe0a611b8fc2d873f6b271cb1de07c0c9eaae509b",
       "symbol": "USDC",
-      "debt_usd": 10160.68,
+      "debt_usd": 10160.7,
       "is_liquidatable": false,
-      "est_bonus_usd": 812.85,
+      "est_bonus_usd": 812.86,
       "label": "Compound V3 USDC Comet ($10,161 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
     },
     {
@@ -129,9 +129,9 @@
       "market": "0xd98Be00b5D27fc98112BdE293e487f8D4cA57d07",
       "borrower": "0x4f0abb133d18e99fac25cb3e79ada7c8c5bb311e",
       "symbol": "USDT",
-      "debt_usd": 8487.18,
+      "debt_usd": 8487.2,
       "is_liquidatable": false,
-      "est_bonus_usd": 678.97,
+      "est_bonus_usd": 678.98,
       "label": "Compound V3 USDT Comet ($8,487 USDT Debt \u2022 8% Zero-Capital Absorb Bonus)"
     },
     {
@@ -139,7 +139,7 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0x4e562727eb22846aa8f242caedca844796332b53",
       "symbol": "USDC",
-      "debt_usd": 8342.59,
+      "debt_usd": 8342.61,
       "is_liquidatable": false,
       "est_bonus_usd": 667.41,
       "label": "Compound V3 USDC Comet ($8,343 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -147,9 +147,19 @@
     {
       "protocol": "COMPOUND_V3_COMET",
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
+      "borrower": "0x002fb0c5d1209f8f5616ba3d211be36c4d237d55",
+      "symbol": "USDC",
+      "debt_usd": 5610.33,
+      "is_liquidatable": false,
+      "est_bonus_usd": 448.83,
+      "label": "Compound V3 USDC Comet ($5,610 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
+    },
+    {
+      "protocol": "COMPOUND_V3_COMET",
+      "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0x245f9297b2ec37afc0ab6d548a84fcb5e76114f9",
       "symbol": "USDC",
-      "debt_usd": 5226.39,
+      "debt_usd": 5226.4,
       "is_liquidatable": false,
       "est_bonus_usd": 418.11,
       "label": "Compound V3 USDC Comet ($5,226 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -159,7 +169,7 @@
       "market": "0xd98Be00b5D27fc98112BdE293e487f8D4cA57d07",
       "borrower": "0xd7b6d1005359d2823173f5293c289c715f7660a2",
       "symbol": "USDT",
-      "debt_usd": 4630.84,
+      "debt_usd": 4630.85,
       "is_liquidatable": false,
       "est_bonus_usd": 370.47,
       "label": "Compound V3 USDT Comet ($4,631 USDT Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -169,7 +179,7 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0xd92aeb2c9dc7d959db4bc38676b38ec7c7136a1f",
       "symbol": "USDC",
-      "debt_usd": 3795.01,
+      "debt_usd": 3795.02,
       "is_liquidatable": false,
       "est_bonus_usd": 303.6,
       "label": "Compound V3 USDC Comet ($3,795 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -209,7 +219,7 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0x13adb56198ea3e0789c28a5528c07b4d5d674ce3",
       "symbol": "USDC",
-      "debt_usd": 3356.18,
+      "debt_usd": 3356.19,
       "is_liquidatable": false,
       "est_bonus_usd": 268.49,
       "label": "Compound V3 USDC Comet ($3,356 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -229,7 +239,7 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0x00d40d7f848f7591e6f3fc3a4674365a9bbfe695",
       "symbol": "USDC",
-      "debt_usd": 2496.62,
+      "debt_usd": 2496.63,
       "is_liquidatable": false,
       "est_bonus_usd": 199.73,
       "label": "Compound V3 USDC Comet ($2,497 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
@@ -249,7 +259,7 @@
       "market": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
       "borrower": "0x3bd8a68645e26bdd68109fb10082444d4d80f83c",
       "symbol": "USDC",
-      "debt_usd": 2094.95,
+      "debt_usd": 2094.96,
       "is_liquidatable": false,
       "est_bonus_usd": 167.6,
       "label": "Compound V3 USDC Comet ($2,095 USDC Debt \u2022 8% Zero-Capital Absorb Bonus)"
