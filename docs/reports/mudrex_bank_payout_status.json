@@ -26,8 +26,8 @@
     "active_borrowers_monitored": 30,
     "comet_borrowers_monitored": 30,
     "radiant_v2_borrowers_monitored": 0,
-    "total_monitored_debt_usd": 348804.55,
-    "total_monitored_debt_inr": 33108527.89,
+    "total_monitored_debt_usd": 348805.11,
+    "total_monitored_debt_inr": 33108581.04,
     "liquidatable_now": 0
   },
   "gas_spike_circuit_breaker_tripped": false,
@@ -36,6 +36,6 @@
   "bidirectional_reverse_mirrors_active": true,
   "liquidation_swap_fee_tier_1bp_active": true,
   "stealth_5_shields_active": true,
-  "ts": 1797878025.4780169,
-  "hmac_sha256_integrity": "82e85a5c763b538e39553b7fb37611e5768f6caeac34126343f99c90d74bcb7c"
+  "ts": 1797881093.5708687,
+  "hmac_sha256_integrity": "b1ae29341bcc72ff919e61c62f1a10e21d6c51b30dd478df0c9153d184f00d8b"
 }
