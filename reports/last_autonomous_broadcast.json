@@ -91,8 +91,8 @@
     "wss_sequencer_feed": {
       "connected": true,
       "endpoint": "wss://arb1-feed.arbitrum.io/feed",
-      "frames_received": 20,
-      "oracle_updates_detected": 2,
+      "frames_received": 7,
+      "oracle_updates_detected": 1,
       "whale_swaps_decoded": 0,
       "co_location_region": "AWS us-east-1 (N. Virginia \u2014 Co-Located with Arbitrum Sequencer)"
     },
@@ -117,7 +117,7 @@
     "bidirectional_reverse_mirrors_active": true,
     "liquidation_swap_fee_tier_1bp_active": true,
     "stealth_5_shields_active": true,
-    "ts": 1798585254.2992272
+    "ts": 1798585256.828116
   },
   "table2_under_2pct_fast_triggers": [
     {
@@ -131,9 +131,9 @@
         "daily_hf_drift": 8.8e-05,
         "hf_next_250ms_block": 1.0095958,
         "hf_next_60s": 1.00959574,
-        "eta_seconds": 9457650,
+        "eta_seconds": 9457649,
         "eta_hours": 2627.12,
-        "predicted_liq_unix_ts": 1808042902,
+        "predicted_liq_unix_ts": 1808042903,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -151,9 +151,9 @@
         "daily_hf_drift": 4.9e-05,
         "hf_next_250ms_block": 1.01109816,
         "hf_next_60s": 1.01109813,
-        "eta_seconds": 19445735,
+        "eta_seconds": 19445732,
         "eta_hours": 5401.59,
-        "predicted_liq_unix_ts": 1818030987,
+        "predicted_liq_unix_ts": 1818030986,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -171,9 +171,9 @@
         "daily_hf_drift": 4.9e-05,
         "hf_next_250ms_block": 1.02153703,
         "hf_next_60s": 1.02153699,
-        "eta_seconds": 37734624,
+        "eta_seconds": 37734623,
         "eta_hours": 10481.84,
-        "predicted_liq_unix_ts": 1836319876,
+        "predicted_liq_unix_ts": 1836319877,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_LONG_TAIL_SWEET_SPOT",
@@ -191,9 +191,9 @@
         "daily_hf_drift": 4.9e-05,
         "hf_next_250ms_block": 1.02262745,
         "hf_next_60s": 1.02262742,
-        "eta_seconds": 39645050,
+        "eta_seconds": 39645047,
         "eta_hours": 11012.51,
-        "predicted_liq_unix_ts": 1838230302,
+        "predicted_liq_unix_ts": 1838230301,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -211,9 +211,9 @@
         "daily_hf_drift": 4.9e-05,
         "hf_next_250ms_block": 1.022705,
         "hf_next_60s": 1.02270497,
-        "eta_seconds": 39780917,
+        "eta_seconds": 39780914,
         "eta_hours": 11050.25,
-        "predicted_liq_unix_ts": 1838366169,
+        "predicted_liq_unix_ts": 1838366168,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -231,9 +231,9 @@
         "daily_hf_drift": 0.000148,
         "hf_next_250ms_block": 1.02466367,
         "hf_next_60s": 1.02466357,
-        "eta_seconds": 14404168,
+        "eta_seconds": 14404167,
         "eta_hours": 4001.16,
-        "predicted_liq_unix_ts": 1812989420,
+        "predicted_liq_unix_ts": 1812989421,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -250,10 +250,10 @@
         "net_decay_apy_pct": 5.4,
         "daily_hf_drift": 0.000148,
         "hf_next_250ms_block": 1.02670118,
-        "hf_next_60s": 1.02670108,
+        "hf_next_60s": 1.02670107,
         "eta_seconds": 15594071,
         "eta_hours": 4331.69,
-        "predicted_liq_unix_ts": 1814179323,
+        "predicted_liq_unix_ts": 1814179325,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_B_MID_CAP_BORROWER",
@@ -269,9 +269,9 @@
       "interest_creep_eta": {
         "net_decay_apy_pct": 3.2,
         "daily_hf_drift": 8.8e-05,
-        "hf_next_250ms_block": 1.02698834,
-        "hf_next_60s": 1.02698828,
-        "eta_seconds": 26597990,
+        "hf_next_250ms_block": 1.02698833,
+        "hf_next_60s": 1.02698827,
+        "eta_seconds": 26597988,
         "eta_hours": 7388.33,
         "predicted_liq_unix_ts": 1825183242,
         "quiet_block_sniper_armed": false
@@ -290,10 +290,10 @@
         "net_decay_apy_pct": 3.2,
         "daily_hf_drift": 8.8e-05,
         "hf_next_250ms_block": 1.0315236,
-        "hf_next_60s": 1.03152354,
+        "hf_next_60s": 1.03152353,
         "eta_seconds": 31067489,
         "eta_hours": 8629.86,
-        "predicted_liq_unix_ts": 1829652741,
+        "predicted_liq_unix_ts": 1829652743,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -311,9 +311,9 @@
         "daily_hf_drift": 4.9e-05,
         "hf_next_250ms_block": 1.03675126,
         "hf_next_60s": 1.03675122,
-        "eta_seconds": 64389956,
+        "eta_seconds": 64389953,
         "eta_hours": 17886.1,
-        "predicted_liq_unix_ts": 1862975208,
+        "predicted_liq_unix_ts": 1862975207,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_LONG_TAIL_SWEET_SPOT",
@@ -333,7 +333,7 @@
         "hf_next_60s": 1.03786839,
         "eta_seconds": 22115782,
         "eta_hours": 6143.27,
-        "predicted_liq_unix_ts": 1820701034,
+        "predicted_liq_unix_ts": 1820701036,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -353,7 +353,7 @@
         "hf_next_60s": 1.03972416,
         "eta_seconds": 23199551,
         "eta_hours": 6444.32,
-        "predicted_liq_unix_ts": 1821784803,
+        "predicted_liq_unix_ts": 1821784805,
         "quiet_block_sniper_armed": false
       },
       "solo_win_tier": "TIER_A_SOLO_SWEET_SPOT",
@@ -738,10 +738,10 @@
   "aave_v3_borrowers_monitored": 216,
   "multi_route_bundle_probes": 0,
   "total_rpc_checks_per_cycle": 155,
-  "cycles_scanned": 7,
-  "scan_duration_sec": 0.213,
-  "rpc_latency_min_ms": 212.88,
-  "rpc_latency_avg_ms": 313.99,
+  "cycles_scanned": 1,
+  "scan_duration_sec": 0.261,
+  "rpc_latency_min_ms": 260.11,
+  "rpc_latency_avg_ms": 260.11,
   "chainlink_eth_usd_price": 1537.48,
   "univ3_1bp_eth_spot_usd": 1537.99,
   "oracle_deviation_bps": 3.32,
@@ -781,13 +781,13 @@
   "aws_failover_state": {
     "role": "ACTIVE_FAILOVER_BROADCASTER",
     "aws_online": false,
-    "aws_heartbeat_age_sec": 5498449.7,
+    "aws_heartbeat_age_sec": 5498452.2,
     "broadcast_enabled": true,
     "rtt_half_precompensation": {
-      "target_block_timestamp_uint40": 1798585255,
+      "target_block_timestamp_uint40": 1798585257,
       "measured_min_rtt_ms": 45.0,
       "one_way_flight_lead_ms": 22.5,
-      "precompensated_fire_epoch": 1798585254.9775,
+      "precompensated_fire_epoch": 1798585256.9775,
       "staggered_4nonce_offsets_ms": [
         -15.0,
         0.0,
@@ -988,11 +988,11 @@
   "liquidation_swap_fee_tier_1bp_active": true,
   "asm_kernel_complexity": {
     "asm_loaded": true,
-    "latency_ns": 29135,
-    "per_route_ns": 1820.94,
+    "latency_ns": 20358,
+    "per_route_ns": 1272.38,
     "complexity": "O(1) Time | O(1) Auxiliary Space | O(1) Closed-Form Lagrangian Math",
     "top_sweet_spot_usd": 44270.5
   },
-  "ts": 1798585254.3121715,
-  "hmac_sha256_integrity": "4ed0921c57fecff84802e84810590e57ad3cfbce7df252e41df0e5e36cb8e862"
+  "ts": 1798585256.8355284,
+  "hmac_sha256_integrity": "df41bba0b461348e894ae0cecd5f0492873c35192df7e199780f6df1ca71fc1a"
 }
