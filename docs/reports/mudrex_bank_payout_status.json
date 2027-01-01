@@ -23,11 +23,11 @@
     "radiant_v2_pool": "0xF4B1486DD74D07706052A33d31d7c0AAFD0659E1",
     "silo_finance_repository": "0x8658047e48CC09161f4152c79155Dac1d710Ff0a",
     "dolomite_margin": "0x6Bd780E7fDf01D77e4d475c821f1e7AE05409072",
-    "active_borrowers_monitored": 29,
-    "comet_borrowers_monitored": 29,
+    "active_borrowers_monitored": 30,
+    "comet_borrowers_monitored": 30,
     "radiant_v2_borrowers_monitored": 0,
-    "total_monitored_debt_usd": 388523.92,
-    "total_monitored_debt_inr": 36878690.49,
+    "total_monitored_debt_usd": 391316.36,
+    "total_monitored_debt_inr": 37143748.89,
     "liquidatable_now": 0
   },
   "gas_spike_circuit_breaker_tripped": false,
@@ -36,6 +36,6 @@
   "bidirectional_reverse_mirrors_active": true,
   "liquidation_swap_fee_tier_1bp_active": true,
   "stealth_5_shields_active": true,
-  "ts": 1798807792.6624634,
-  "hmac_sha256_integrity": "b5eab31a38d78ffebe8f0e759d2b7b44fb89868cebba349cdd0110364d839b84"
+  "ts": 1798810870.3065374,
+  "hmac_sha256_integrity": "c46714517ee4a4970da384367475e83d00982ea8819102145700093ca622bda4"
 }
