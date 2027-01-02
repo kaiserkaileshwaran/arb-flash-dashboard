@@ -1,11 +1,11 @@
 {
   "ok": true,
   "engine_binary": "./bin/arb_sniper_asm (Native C/Assembly Pthreads + HTTP/2 TCP_NODELAY)",
-  "rpc_endpoint": "https://arb1.arbitrum.io/rpc",
-  "asm_eval_ns": 194.8,
-  "asm_eval_us": 0.195,
-  "rpc_rtt_ms": 32.77,
-  "block_number": 538821334,
+  "rpc_endpoint": "https://arbitrum.drpc.org",
+  "asm_eval_ns": 238.9,
+  "asm_eval_us": 0.239,
+  "rpc_rtt_ms": 15.00,
+  "block_number": 538821337,
   "gas_price_gwei": 0.0200,
   "latest_nonce": 30,
   "latest_nonce_hex": "0x1e",
@@ -22,5 +22,5 @@
   "total_onchain_inr": "83.60",
   "metamask_eth_balance": "0.00000472",
   "relayer_eth_balance": "0.00002001",
-  "updated_epoch": 1798855873
+  "updated_epoch": 1798855874
 }
