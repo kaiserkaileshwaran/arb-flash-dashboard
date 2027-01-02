@@ -11,7 +11,7 @@
     "connected": true,
     "endpoint": "wss://arb1-feed.arbitrum.io/feed",
     "frames_received": 18,
-    "oracle_updates_detected": 0,
+    "oracle_updates_detected": 2,
     "whale_swaps_decoded": 0,
     "co_location_region": "AWS us-east-1 (N. Virginia \u2014 Co-Located with Arbitrum Sequencer)"
   },
@@ -36,6 +36,6 @@
   "bidirectional_reverse_mirrors_active": true,
   "liquidation_swap_fee_tier_1bp_active": true,
   "stealth_5_shields_active": true,
-  "ts": 1798868731.5078974,
-  "hmac_sha256_integrity": "7b662d7d5edc9100dfb974d9285ac058f7ae28bda5ebd58187df92274dc9aa63"
+  "ts": 1798868980.8219464,
+  "hmac_sha256_integrity": "2a09386148ffa85461e413b14f95572bd338cccaf9e70a37b98dccf4cb47faa2"
 }
